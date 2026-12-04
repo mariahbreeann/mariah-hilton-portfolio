@@ -1,0 +1,6 @@
+# Python temp files
+__pycache__/
+*.pyc
+
+# Full resume with phone number: keep it on your computer only
+assets/resume/*.docx
