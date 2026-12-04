@@ -77,7 +77,8 @@ h1, h2, h3, .serif {{ font-family: 'Fraunces', serif !important; letter-spacing:
 .hero h1 {{ color: {INK}; font-size: 3.1rem; margin: .3rem 0 .4rem; line-height: 1.05; }}
 .hero .title {{ font-size: 1.15rem; font-weight: 600; }}
 .hero .tag {{ max-width: 640px; margin-top: .6rem; font-size: 1.05rem; }}
-.hero a {{ color: {INK}; border-bottom: 1.5px solid {GREEN}; font-weight: 600; text-decoration: none; margin-right: 1.2rem; }}
+.hero > * {{ position: relative; z-index: 1; }}
+.hero a {{ white-space: nowrap; display: inline-block; margin-bottom: .4rem;  color: {INK}; border-bottom: 1.5px solid {GREEN}; font-weight: 600; text-decoration: none; margin-right: 1.2rem; }}
 
 .monogram {{ width: 170px; height: 170px; border-radius: 50%; background: {GOLD}; color: {INK}; border: 1.5px solid {INK};
         display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif;
@@ -141,6 +142,12 @@ h1, h2, h3, .serif {{ font-family: 'Fraunces', serif !important; letter-spacing:
 .text-link, .text-link:visited {{ color: {INK} !important; font-weight: 600; text-decoration: none; border-bottom: 1.5px solid {GREEN}; }}
 .pair-label {{ font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.2rem; text-align: center; margin: 1.4rem 0 .6rem; }}
 .media-text.story .label {{ display: block; margin-top: .9rem; }}
+@media (max-width: 640px) {{
+  .hero {{ padding: 1.8rem 1.5rem 1.6rem; }}
+  .hero:after {{ width: 120px; height: 120px; border-width: 16px; right: -55px; top: -55px; }}
+  .hero h1 {{ font-size: 2.3rem; }}
+  .why, .cta {{ padding: 1.6rem 1.4rem; }}
+}}
 .footer {{ text-align: center; color: {INK}; font-size: .85rem; margin: 3rem 0 1rem; }}
 </style>
 """,
