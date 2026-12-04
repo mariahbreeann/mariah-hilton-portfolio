@@ -196,7 +196,7 @@ def render_site(site):
                 if asset(extra):
                     st.image(str(asset(extra)), width="stretch")
         else:
-            url = site["url"].rstrip("/") + "/?embed=true"
+            url = site["url"] if "embed=true" in site["url"] else site["url"].rstrip("/") + "/?embed=true"
             components.iframe(url, height=560 if site.get("story") else 460, scrolling=True)
             caption("Live preview. If the app is asleep, open it to wake it up.")
     st.markdown("---")

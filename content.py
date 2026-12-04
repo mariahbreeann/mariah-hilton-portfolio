@@ -81,7 +81,7 @@ WHY_EXAMPLE = {
         "location *could* carry. So I built a prototype map that would let each location show the flavors it "
         "actually carries, with seasonal flavors flagged. Cost to build: $0."
     ),
-    "url": "https://handels-flavor-finder.streamlit.app/",
+    "url": "https://handels-flavor-finder.streamlit.app/?embed=true",
     "more": "The full story is in my Portfolio.",
 }
 
@@ -172,7 +172,7 @@ WEBSITES = [
     {
         "name": "Handel's Flavor Finder",
         "folder": "professional",
-        "url": "https://handels-flavor-finder.streamlit.app/",
+        "url": "https://handels-flavor-finder.streamlit.app/?embed=true",
         "description": "A prototype map of Handel's locations, built so each one could show the flavors it carries, with seasonal flavors flagged.",
         "stack": ["Python", "Streamlit", "Maps"],
         "screenshot": "assets/websites/handels_flavor_finder.png",
@@ -187,7 +187,7 @@ WEBSITES = [
     {
         "name": "Mariah's Concert Tracker",
         "folder": "personal",
-        "url": "https://mariah-s-concert-tracker.streamlit.app/",
+        "url": "https://mariah-s-concert-tracker.streamlit.app/?embed=true",
         "description": "Shares the concerts I plan to attend each year with family and friends, and projects what I'll spend per ticket so I stay within my budget.",
         "stack": ["Python", "Streamlit", "Ticketmaster API"],
         "screenshot": "assets/websites/concert_tracker.png",
@@ -200,7 +200,7 @@ WEBSITES = [
     {
         "name": "Fantasy Football Draft Recommender",
         "folder": "personal",
-        "url": "https://mariah-and-tori-s-fantasy-football-draft-recommender.streamlit.app/Yahoo_Draft",
+        "url": "https://mariah-and-tori-s-fantasy-football-draft-recommender.streamlit.app/Yahoo_Draft?embed=true",
         "description": "A draft-day recommender I built for my best friend Tori and me for our Yahoo and Sleeper leagues.",
         "stack": ["Python", "Streamlit", "Weighted scoring"],
         "screenshot": "assets/websites/fantasy_football_home.png",
@@ -214,7 +214,7 @@ WEBSITES = [
     {
         "name": "Grinchmas Games",
         "folder": "personal",
-        "url": "https://grinchmas-games.streamlit.app/",
+        "url": "https://grinchmas-games.streamlit.app/?embed=true",
         "description": "Three party games for my dad's annual ugly Christmas sweater party, inspired by Jeopardy, Family Feud, and Name That Tune.",
         "stack": ["Python", "Streamlit", "Game design"],
         "screenshot": "assets/websites/grinchmas_games.png",
